@@ -1,4 +1,5 @@
 import ClassComponent from "./components/ClassComponent.tsx";
+import FunctionalComponent from "./components/FunctionalComponent.tsx";
 
 function App() {
 
@@ -7,6 +8,7 @@ function App() {
     <>
       {/*Χρήση του ClassComponent.tsx που δημιούργησα*/}
       <ClassComponent/>
+      <FunctionalComponent/>
 
     </>
   )
