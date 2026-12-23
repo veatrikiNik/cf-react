@@ -1,1 +1,7 @@
 @import "tailwindcss";
+/* σελ 35 από ch2*/
+
+@theme {
+    --color-cf-dark-red: #762124;
+    --color-cf-dark-gray: #2b2b2b;
+}
