@@ -8,6 +8,7 @@ import Header from "./components/Header.tsx";
 import Footer from "@/components/Footer.tsx";
 import Layout from "@/components/Layout.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
+import UserList from "./components/UserList.tsx";
 
 function App() {
     return (
@@ -37,6 +38,8 @@ function App() {
             >
                 <p>I am a Class Composition</p>
             </Card>
+            <UserList/>
+
         </LayoutWithTitle>
     )
 }
