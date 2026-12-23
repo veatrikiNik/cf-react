@@ -8,6 +8,12 @@
     "allowArbitraryExtensions": true,
     "skipLibCheck": true,
 
+
+//  Το παρακάτω προστέθηκε λόγω της αλλαγής με το alias στο αρχείο vite.config.ts
+    "paths":{
+      "@/*": ["./src/*"]
+    },
+
     /* Bundler mode */
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,

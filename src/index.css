@@ -1,7 +1,14 @@
 @import "tailwindcss";
 /* σελ 35 από ch2*/
 
+/*Στο theme βάζω όποιο χρωμα επιθυμώ*/
 @theme {
-    --color-cf-dark-red: #762124;
-    --color-cf-dark-gray: #2b2b2b;
+    /*Διάλεξη 2 λεπτο 1:40 */
+    /*ως best practice παίρνω με το σταγονόμετρο από το Inspect της σελίδς το χρωμα που υπάρχει στο logo */
+    /*Αυτο το χρώμα θα αντιστοιχεί στο header*/
+    --color-cf-dark-red: #752123;
+
+    /* Το παρακάτω αντιστοιχεί στο χρώμα του footer της σελίδας μου */
+    --color-cf-gray: #2b2d2f;
+    --color-cf-dark-gray:#202123;
 }
