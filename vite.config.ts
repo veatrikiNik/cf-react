@@ -10,3 +10,4 @@ export default defineConfig({
   },
   plugins: [react(),  tailwindcss()],
 })
+// σελ 34 από ch2.
