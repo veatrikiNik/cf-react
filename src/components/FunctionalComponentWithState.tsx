@@ -2,8 +2,16 @@ import {useState} from "react";
 
 const FunctionalComponentWithState= ()=>{
     // Δηλώσαμε initialValue 0
-    //το αποτέλεσμα της γραμμης11 έρχεται και αποθηκευεται στο count στη γραμμή 6
+    //το αποτέλεσμα της γραμμης19 έρχεται και αποθηκευεται στο count στη γραμμή 6
     const [count, setCount] = useState(0);
+
+    // Μπορώ στα state να δηλώνω και άλλους τύπους π.χ Generics
+    // τα Generics υπενθυμίζεται ότι υλοποιούνται με angle brackets
+
+    //Παραδείγματα δήλωσης state με τύπο Generics
+
+    //const [user, setUser] = useState<User | null>(null);
+    //const [item, setItem] = useState<Item[]>([])
 
 
     const increaseCount = ()=>{

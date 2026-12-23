@@ -9,6 +9,8 @@ import Footer from "@/components/Footer.tsx";
 import Layout from "@/components/Layout.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
 import UserList from "./components/UserList.tsx";
+import CounterWithoutState from "@/components/CounterWithoutState.tsx";
+import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
 
 function App() {
     return (
@@ -39,7 +41,8 @@ function App() {
                 <p>I am a Class Composition</p>
             </Card>
             <UserList/>
-
+            <CounterWithoutState/>
+            <FunctionalComponentWithState/>
         </LayoutWithTitle>
     )
 }
