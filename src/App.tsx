@@ -5,43 +5,40 @@ import ProductComponent from "./components/ProductComponent.tsx";
 import ArrowFunctionalComponentWithProps from "./components/ArrowFunctionalComponentWithProps.tsx";
 import Card from "./components/Card.tsx";
 import Header from "./components/Header.tsx";
+import Footer from "@/components/Footer.tsx";
+import Layout from "@/components/Layout.tsx";
+import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
 
 function App() {
+    return (
+        <LayoutWithTitle pageTitle="Home Page">
+            {/*Χρήση του ClassComponent.tsx που δημιούργησα*/}
+            <ClassComponent />
 
+            {/*Χρηση του FunctionalComponent που δημιούργησα*/}
+            <FunctionalComponent />
 
-  return (
-    <>
-        {/*Πάνω πάνω προσθέτω πάντα το component του Header*/}
-        <Header/>
-        {/*Χρήση του ClassComponent.tsx που δημιούργησα*/}
-        <ClassComponent/>
+            {/*Χρηση του Arrow Functional Component που δημιούργησα*/}
+            <ArrowFunctionalComponent />
 
-       {/*  Χρηση του FunctionalComponent που δημιούργησα*/}
-        <FunctionalComponent/>
+            {/*Χρηση του ProductComponent που δημιούργησα*/}
+            {/*<ProductComponent name="Laptop" price={1200} />*/}
+            {/*<ProductComponent name="Monitor" price={300} />*/}
+            {/*<ProductComponent name="Keyboard" price={80} />*/}
 
-    {/*   Χρηση του Arrow Functional Component που δημιούργησα */}
-      <ArrowFunctionalComponent/>
+            {/*Χρήση του ArrowFunctionalComponentWithProps που δημιούργησα*/}
+            <ArrowFunctionalComponentWithProps
+                title="I am an Arrow Functional Component with Props"
+            />
 
-    {/*    Χρηση του ProductComponent που δημιούργησα */}
-        <ProductComponent name="Laptop" price={1200} />
-        <ProductComponent name="Monitor" price={300} />
-        <ProductComponent name="Keyboard" price={80} />
-
-        {/*Χρήση του ArrowFunctionalComponentWithProps που δημιούργησα*/}
-        <ArrowFunctionalComponentWithProps
-            title="I am an Arrow Functional Component with Props"/>
-
-        <Card
-            title= "I am a functional Card Component with Props"
-            description= "loremloremlorem!"
-        >
-            <p>I am a Class Composition</p>
-
-
-        </Card>
-
-    </>
-  )
+            <Card
+                title="I am a functional Card Component with Props"
+                description="loremloremlorem!"
+            >
+                <p>I am a Class Composition</p>
+            </Card>
+        </LayoutWithTitle>
+    )
 }
 
 export default App
